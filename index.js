@@ -4,7 +4,7 @@ function validarCedula() {
     let resultado = document.getElementById("resultado");
 
     if(cedula.length != 11 || isNaN(cedula)){
-        resultado.innerHTML = "Formato de cédula incorrecto";
+        resultado.innerHTML = "FORMATO CEDULA ES INCORRECTO!!";
         return;
     }
 
@@ -29,5 +29,6 @@ function validarCedula() {
     }else{
         resultado.innerHTML = "CÉDULA ES INCORRECTA";
     }
+
 
 }
