@@ -1,0 +1,35 @@
+body{
+    background-color: rgb(8, 8, 142);
+    font-family: Arial;
+    text-align: center;
+    margin-top: 100px;
+}
+div.cedula{
+    background-color: aliceblue;
+    width: 450px;
+    margin: 0 auto;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+input{   
+    padding:10px;
+    font-size:16px;
+}
+
+button{ 
+    padding:10px 20px;
+    margin-left:10px;
+    font-size:16px;
+}
+button:hover{
+    background-color: rgb(8, 8, 142);
+    color: white;
+    cursor: pointer;
+}
+
+#resultado{
+        color: blue;
+    margin-top:20px;
+    font-weight:bold;
+}
